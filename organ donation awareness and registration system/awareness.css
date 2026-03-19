@@ -1,0 +1,254 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom, #e6f5f1, #ffffff);
+}
+
+/* NAVBAR */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+
+.logo{
+    font-size:24px;
+    font-weight:600;
+    color:#0f766e;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:700;
+    position:relative;
+    padding-bottom:5px;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:2px;
+    background:#0f766e;
+    transition:0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after{
+    width:100%;
+}
+
+/* HERO */
+
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:25px;
+}
+
+.hero{
+    position: relative;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    color: white;
+    overflow: hidden;
+
+    /* Image + Gradient Merge */
+    background:
+        linear-gradient(to right, rgba(16,94,89,0.8), rgba(63,191,155,0.7)),
+        url("image/ba.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Bottom Curve Effect */
+.hero::after{
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 120%;
+    height: 120px;
+
+    border-top-left-radius: 100% 80px;
+    border-top-right-radius: 100% 80px;
+}
+.btn{
+    background:white;
+    color:#2c8c7a;
+    padding:10px 25px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:600;
+
+}
+
+.hero-image img{
+    width:350px;
+}
+
+
+/* WHY SECTION scroll */
+#why{
+    scroll-margin-top: 100px;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* WHY SECTION */
+.why{
+    text-align:justify;
+    padding:80px 50px;
+}
+
+.why h2{
+    font-size:32px;
+    margin-bottom:10px;
+    color: #1e6f61;
+}
+
+.subtitle{
+    color:gray;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    font-size: 12PX;
+    text-align: center;
+    color: #ffffff;
+    
+}
+
+.card{
+    background:#0f766e;
+    padding:30px;
+    width:280px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#333;
+    font-size: 16PX;
+}
+
+/* WHO SECTION */
+
+.who{
+    padding:40px 60px;   
+    margin-top:-70px;    
+    background:#f7fdfc;
+    text-align:center;
+}
+
+.who ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.who li{
+    margin:5px 0;
+    font-size:18px;
+}
+
+/* BOTTOM */
+.bottom-section{
+    display:flex;
+    justify-content:space-around;
+    padding:80px;
+    background: linear-gradient(to right, #0f766e, #4caf50);
+    
+}
+
+
+.cta{
+    max-width:400px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.cta .btn{
+    margin-top:20px;  
+    align-self:flex-start;
+    background:rgba(149, 143, 143, 0.861);
+    color: black;
+}
+
+.faq-item{
+    background:rgba(149, 143, 143, 0.861);
+    margin:10px 0;
+    border-radius:5px;
+    overflow:hidden;
+    cursor:pointer;
+    gap: 5px;
+}
+
+.faq-question{
+    padding:15px;
+    font-weight:600;
+}
+
+.faq-answer{
+    padding:0 15px;
+    max-height:0;
+    overflow:hidden;
+    transition:0.4s ease;
+    background:rgba(255,255,255,0.05);
+}
+
+.faq-item.active .faq-answer{
+    padding:15px;
+    max-height:200px;
+}
+
+
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0e3d35;
+    color:white;
+}
